@@ -6,7 +6,6 @@ boutonMenu.addEventListener("click", function () {
     menu.classList.toggle("is-open");
 
 });
-
 let liens = document.querySelectorAll(".navbar a");
 
 liens.forEach(function (lien) {
@@ -19,7 +18,6 @@ liens.forEach(function (lien) {
 
 });
 
-//FAVORIS ❤️
 
 let coeurs = document.querySelectorAll(".heart");
 
