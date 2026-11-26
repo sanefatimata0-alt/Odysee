@@ -270,7 +270,7 @@ Plusieurs fonctionnalités pourraient être ajoutées dans une prochaine version
 
  Auteur
 
-Fatimata Sané
+Fatimata SANE
 
 Projet réalisé dans le cadre de l'apprentissage du développement web.
 
